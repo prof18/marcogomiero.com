@@ -6,7 +6,7 @@
     <description>Recent content on Marco Gomiero</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 27 Jul 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:45:00 +0000</lastBuildDate>
     <atom:link href="https://www.marcogomiero.com/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>FeedFlow</title>
@@ -154,6 +154,13 @@
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid></guid>
       <description>A Wear OS app to toggle your phone&amp;rsquo;s mobile hotspot straight from your smartwatch.</description>
+    </item>
+    <item>
+      <title>Do we still need Android Studio?</title>
+      <link>https://www.marcogomiero.com/talks/2026/do-we-still-need-android-studio-droidcon-london/</link>
+      <pubDate>Fri, 11 Dec 2026 08:45:00 +0000</pubDate>
+      <guid>https://www.marcogomiero.com/talks/2026/do-we-still-need-android-studio-droidcon-london/</guid>
+      <description>The rise of agentic engineering has led to a change in day-to-day tooling. We used to live in the IDE, doing everything inside it and dreaming of doing everything without leaving it because we would lose time. &lt;br&gt;&lt;br&gt; Now there are CLIs, harnesses, dedicated apps, and code review tools that allows to cover the full development lifecycle without even opening an IDE. Is the IDE not needed anymore, or is it just changing and evolving into something else? &lt;br&gt;&lt;br&gt; In this session, we&amp;rsquo;ll see how to develop Android apps without using Android Studio directly: agents driven from a CLI or an app, code reviewed in dedicated tools, validation run through the Android CLI, emulators created from the command line, and agents debugging themselves with ADB and logcat. We&amp;rsquo;ll also look at how custom instructions can give those agents guardrails. &lt;br&gt;&lt;br&gt; But this won&amp;rsquo;t only be a practical session; we will try to understand what an IDE means and how its shape is changing in this new era of software development</description>
     </item>
     <item>
       <title>Code review comments are the rules you forgot to write down</title>
