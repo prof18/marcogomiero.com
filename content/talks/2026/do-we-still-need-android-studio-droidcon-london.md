@@ -12,4 +12,5 @@ In this session, we'll see how to develop Android apps without using Android Stu
 <br><br>
 But this won't only be a practical session; we will try to understand what an IDE means and how its shape is changing in this new era of software development"
 speakerDeck: ec58c33a191d4e3fb5bbde480eef6bd3
+youtube: GwnIpkKVKws
 ---
